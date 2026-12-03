@@ -15,6 +15,15 @@ Built for the **Gnome Tavern Hackathon** (Gno.land, on DoraHacks).
 - **Deploy tx:** `DLhvQ4qm56CJ5Hye733vtA0QEGcFbpCUqER61uUXtJg=` (block 1596929, Onyx `onyx-1`)
 - **First draw tx:** `1SgHqwTiPIiwlW9cWlA1bVFrCr+cTeRTnQ7cxAkVuH4=` (block 1596948)
 
+## Demo video
+
+A 72-second captioned walkthrough (no narration): the live deployment on
+gnoweb, a real `Draw()` call from the terminal, and the realm page afterwards
+with the new draw recorded in the ledger.
+
+- **Release page:** https://github.com/lovelife7818-cyber/fortune-barrel/releases/tag/demo-v1
+- **Direct download:** https://github.com/lovelife7818-cyber/fortune-barrel/releases/download/demo-v1/fortune-barrel-demo.mp4
+
 ## How it works
 
 One realm file (`fortunebarrel.gno`, stdlib-only) holds the whole game:
